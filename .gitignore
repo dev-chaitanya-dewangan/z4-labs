@@ -1,0 +1,54 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Next.js build output
+.next/
+out/
+
+# Build outputs
+build/
+dist/
+.cache/
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Local environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Project specific
+data/*.STEP
+data/*.step
+data/*.stl
+data/*.urdf
+!data/README.md
+
+# Python/Uv
+.uv/
+uv.lock
+
+# Test results
+.pytest_cache/
+coverage/
